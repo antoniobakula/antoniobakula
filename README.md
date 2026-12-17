@@ -9,7 +9,6 @@ native Android development with Kotlin and Jetpack Compose.
 
 ### Projects
 - **[Arena 5](https://github.com/antoniobakula/arena-5)**: Android app for booking sports courts (Kotlin, Jetpack Compose) · work in progress
-- **[Habit Quest](https://github.com/antoniobakula/habit-quest)**: habit-tracking app with Firebase backend (team project)
 
 ### Tech
 - **Languages:** C · C# · Python · Kotlin
