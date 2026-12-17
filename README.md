@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Antonio 👋
 
-<!--
-**antoniobakula/antoniobakula** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering student at FERIT Osijek.
+I mostly build apps in C# and .NET MAUI, and I'm currently learning
+native Android development with Kotlin and Jetpack Compose.
 
-Here are some ideas to get you started:
+### Currently
+- Learning Jetpack Compose by building Arena 5
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+- **Habit Quest**: habit-tracking app with Firebase backend (team project)
+
+### Tech
+**Languages:** C · C# · Python · Kotlin
+**Frameworks:** .NET MAUI · Jetpack Compose
+**Backend & tools:** Firebase · Git
+
+### Contact
+📧 bakula.antonio2006@gmail.com
