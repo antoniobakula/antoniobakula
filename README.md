@@ -11,9 +11,9 @@ native Android development with Kotlin and Jetpack Compose.
 - **Habit Quest**: habit-tracking app with Firebase backend (team project)
 
 ### Tech
-**Languages:** C · C# · Python · Kotlin
-**Frameworks:** .NET MAUI · Jetpack Compose
-**Backend & tools:** Firebase · Git
+- **Languages:** C · C# · Python · Kotlin
+- **Frameworks:** .NET MAUI · Jetpack Compose
+- **Backend & tools:** Firebase · Git
 
 ### Contact
 📧 bakula.antonio2006@gmail.com
