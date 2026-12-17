@@ -16,4 +16,4 @@ native Android development with Kotlin and Jetpack Compose.
 - **Backend & tools:** Firebase · Git
 
 ### Contact
-📧 bakula.antonio2006@gmail.com
+📧 antonio.bakula.dev@gmail.com
